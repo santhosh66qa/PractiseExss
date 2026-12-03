@@ -1,11 +1,10 @@
-from pydantic import BaseModel, ValidationError
-## to put sctrict type(data) validation , "a" is object
-#Yes! BaseModel is the parent class (base class) in Pydantic.
+## To put sctrict type(data) validation , "a" is object
+#BaseModel is the parent class (base class) in Pydantic.
 #This is called inheritance in Python.
 
 #When you inherit from BaseModel, your class gets Pydantic's built-in features(Automatic data validation, Type checking at runtime, Data conversion where possible.)
 
-#For AI Agent development, this is important because you want the agent to produce structured, validated data rather than arbitrary responses
+#For AI Agent development, Pydantic is important because you want the agent to produce structured, validated data rather than arbitrary responses
 #When an AI Agent gives an answer, we want the answer in a fixed format with correct data types, not in any random format. Pydantic checks whether the AI Agent's output follows our expected format.
 #Pydantic makes sure your AI Agent returns data in the format you expect.
 
@@ -20,6 +19,8 @@ from pydantic import BaseModel, ValidationError
 # - Is severity a string?
 # - Is retry_required a Boolean?
 # If the data doesn't match the expected structure, Pydantic raises a validation error.
+
+from pydantic import BaseModel, ValidationError
 
 class Student(BaseModel):
     roll_no: int
