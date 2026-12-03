@@ -7,7 +7,7 @@ load_dotenv()
 api_key = os.getenv("GEMINI_API_KEY")
 model = os.getenv("GEMINI_MODEL","gemini-3.5-flash-lite")
 
-#api_key - keyword, model , contents from goole ai, Client is a class
+#api_key - keyword, model , contents from Google Gemini ai, Client is a class provided by from Google Gemini ai
 client = genai.Client(api_key= api_key)
 
 answer= client.models.generate_content(
